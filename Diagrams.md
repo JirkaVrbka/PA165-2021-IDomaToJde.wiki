@@ -10,8 +10,9 @@ Note: The diagrams are WIP and will change over the course of the development.
 
 - here we will list all the drafts as the project evolves
 
-### Class Diagram (first draft 05.04.2021)
-[![Class](https://i.gyazo.com/ff91a33581ec192d87c4d353e71bbae0.png)](https://i.gyazo.com/ff91a33581ec192d87c4d353e71bbae0.png)
+### Class Diagram (first draft 05.04.2021, last edit 05.04.2021)
+![Class](https://user-images.githubusercontent.com/12104610/113612476-2eb38880-9650-11eb-9879-88ca1ed85981.png)
+
 
 > Draft History:
 
