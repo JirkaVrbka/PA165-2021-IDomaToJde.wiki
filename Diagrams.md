@@ -15,8 +15,8 @@ Note: The diagrams are WIP and will change over the course of the development.
 
 
 > Draft History:
-
 - here we will list all the drafts as the project evolves
+- [Version1](https://i.gyazo.com/ff91a33581ec192d87c4d353e71bbae0.png)
 
 ### PDF documents (most recent versions only):
 > UseCase Diagram: TBA
