@@ -10,12 +10,13 @@ Note: The diagrams are WIP and will change over the course of the development.
 
 - here we will list all the drafts as the project evolves
 
-### Class Diagram (first draft 05.04.2021, last edit 05.04.2021)
-![Class](https://user-images.githubusercontent.com/12104610/113612476-2eb38880-9650-11eb-9879-88ca1ed85981.png)
+### Class Diagram (first draft 05.04.2021, last edit 06.04.2021)
+[![Class](https://i.imgur.com/pfGNVKr.png)](https://i.imgur.com/pfGNVKr.png)
 
 
 > Draft History:
 - here we will list all the drafts as the project evolves
+- [Version2](https://user-images.githubusercontent.com/12104610/113612476-2eb38880-9650-11eb-9879-88ca1ed85981.png)
 - [Version1](https://i.gyazo.com/ff91a33581ec192d87c4d353e71bbae0.png)
 
 ### PDF documents (most recent versions only):
