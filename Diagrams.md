@@ -11,11 +11,12 @@ Note: The diagrams are WIP and will change over the course of the development.
 - here we will list all the drafts as the project evolves
 
 ### Class Diagram (first draft 05.04.2021, last edit 06.04.2021)
-[![Class](https://i.imgur.com/LR99DAi.png)](https://i.imgur.com/LR99DAi.png)
+[![Class](https://i.imgur.com/XV5Sf4p.jpg)](https://i.imgur.com/XV5Sf4p.jpg)
 
 
 > Draft History:
 - here we will list all the drafts as the project evolves
+- [Version5](https://i.imgur.com/LR99DAi.png)
 - [Version4](https://user-images.githubusercontent.com/12104610/113726816-d71b2880-96f4-11eb-8153-c49f6ff4a60a.png)
 - [Version3](https://i.imgur.com/pfGNVKr.png)
 - [Version2](https://user-images.githubusercontent.com/12104610/113612476-2eb38880-9650-11eb-9879-88ca1ed85981.png)
